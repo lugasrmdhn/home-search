@@ -24,6 +24,12 @@
 
 - Check for existing events before creating any, and invite other people only when the user asks. Create tour events only after the tour is confirmed.
 
+## House adaptation — how lugas works
+
+- Never present a listing's price, rent or availability from a search snippet or an aggregator index. Open the listing page itself and read the current figure there; if the page cannot be read, mark that home unverified and say when and where you tried.
+- Do not set up the daily new-listing check (or any recurring watch) unless lugas explicitly asks for it. A one-off search stays one-off.
+- Report briefly in casual Indonesian: the few homes that fit, each with its live-checked price and the one tradeoff that matters. Keep lugas's budget ceiling and contact details out of any enquiry sent to an agent or portal.
+
 ## Available connectors
 
 - [Places Search](/opt/hatch/connectors/places/CONNECTOR.md) for schools, groceries, parks and transit near a listing.
